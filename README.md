@@ -1,11 +1,12 @@
-# Hi there, I'm Enrique José Gómez Lucena 👋
+Hi there, I'm Enrique José Gómez Lucena 👋
 
-💻 Software Development Student | Backend enthusiast (Java & Spring)
+💻 Full Stack Developer | Java & Spring Boot Specialist
 
-I'm currently studying the **Advanced Vocational Training Cycle in Multiplatform Application Development (DAM)**.  
-While I currently work in another field, I am completing my **internship at Obuu**, where I am gaining practical experience in **software development and backend technologies**.
+I'm a software developer passionate about building applications, solving problems, and continuously learning and improving my skills.
 
-I enjoy building applications, learning new technologies, and improving my skills in **backend development, APIs, and software architecture**.
+My primary focus is backend development with Java and Spring Boot, with experience in JavaScript, React, and modern web technologies. I'm particularly interested in developing RESTful APIs, database management, software architecture, and building reliable, scalable, and maintainable applications.
+
+I enjoy exploring new technologies, writing clean and efficient code, and turning ideas into practical solutions. I'm always looking for opportunities to grow professionally, take on new challenges, and improve as a developer.
 
 ---
 
